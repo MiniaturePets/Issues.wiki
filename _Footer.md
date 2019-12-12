@@ -1,1 +1,1 @@
-© 2018 Miniature Pets. All rights reserved. 
+© 2020 Miniature Pets. All rights reserved. 
