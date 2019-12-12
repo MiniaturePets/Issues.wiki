@@ -10,10 +10,6 @@ Getting Started with issues, wiki and projects.
 
 We allow the public to post issues on this repository, we love everything organized and kept in one place so we decided using GitHub is the best idea.
 
-### Projects
-
-We invite you to check the Projects tab to see development process in real-time and ideas suggested by you getting inside the list.
-
 ### Wiki
 
 The Wiki is ment to simplify the API and Configuration Files and in general be the first source of support for the community.
@@ -25,11 +21,11 @@ We are highly available throught many platforms to make getting support as easy 
 ### Discord Server
 
 We invite you to join our Discord server! Please bring some food as we're hungry.
-[CLICK HERE](https://discord.gg/E3wcKQF)
+[CLICK HERE](https://discord.gg/yxaP359)
 
 ### Spigot Message
 
-Even though less active, support is also provided through Spigot. [CLICK HERE](https://www.spigotmc.org/conversations/add?to=Domain,NacOJerk&title=MiniaturePets%20Private%20Message%20Support)
+Even though less active, support is also provided through Spigot. [CLICK HERE](https://www.spigotmc.org/conversations/add?to=Amokinio,NacOJerk,MiniaturePets&title=MiniaturePets%20Private%20Message%20Support)
 
 ## Contributing
 
@@ -38,6 +34,8 @@ As for this moment we don't allow public contributions. Sorry.
 ## Authors
 
 * **NacOJerk** - *Lead Developer & Creator* - [SPIGOT](https://www.spigotmc.org/members/nacojerk.5273/)
-* **DrPiggy** - *Former Developer & Community Manager* - [SPIGOT](https://www.spigotmc.org/members/drpiggy.115553/)
+* **DrPiggy** - *Retired Developer* - [SPIGOT](https://www.spigotmc.org/members/drpiggy.115553/)
+* **Amokinio** - *Community Manager* - [SPIGOT](https://www.spigotmc.org/members/amokinio.168129/)
+* **Voigon** - *Developer* - [SPIGOT](https://www.spigotmc.org/members/voigon.23797/)
 
-See also the list of [contributors](https://github.com/danielntech/miniaturepets/contributors) who participated in this project.
+See also the list of [contributors](https://github.com/miniaturepets/miniaturepets/graphs/contributors) who participated in this project.
