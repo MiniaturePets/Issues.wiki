@@ -27,15 +27,9 @@ We invite you to join our Discord server! Please bring some food as we're hungry
 
 Even though less active, support is also provided through Spigot. [CLICK HERE](https://www.spigotmc.org/conversations/add?to=Amokinio,NacOJerk,MiniaturePets&title=MiniaturePets%20Private%20Message%20Support)
 
-## Contributing
-
-As for this moment we don't allow public contributions. Sorry.
-
-## Authors
+## Contributores
 
 * **NacOJerk** - *Lead Developer & Creator* - [SPIGOT](https://www.spigotmc.org/members/nacojerk.5273/)
 * **DrPiggy** - *Retired Developer* - [SPIGOT](https://www.spigotmc.org/members/drpiggy.115553/)
 * **Amokinio** - *Community Manager* - [SPIGOT](https://www.spigotmc.org/members/amokinio.168129/)
 * **Voigon** - *Developer* - [SPIGOT](https://www.spigotmc.org/members/voigon.23797/)
-
-See also the list of [contributors](https://github.com/miniaturepets/miniaturepets/graphs/contributors) who participated in this project.
